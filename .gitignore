@@ -1,0 +1,14 @@
+# Local run output and Python caches
+out/
+__pycache__/
+*.pyc
+
+# Working files from building this entry (not part of the entry)
+requirements-raw.json
+competition-raw.json
+prompt-gemini.txt
+gemini-judging.txt
+push-spec.json
+transcripts.tar.gz
+*-session.jsonl
+muse-usage.jsonl
